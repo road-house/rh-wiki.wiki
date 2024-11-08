@@ -1,12 +1,12 @@
-# OCR Integration for Product Label Scanning in Android/iOS App
+# OCR Integration for Product Label Scanning
 
 ## 1. Introduction
 
 This wiki page outlines the integration of Optical Character Recognition (OCR) technology into an Android/iOS app for scanning product labels and retrieving pricing information.
 
-## 2. System Overview
+## 2. Why OCR?
 
-The app will use the device's camera to capture images of product labels, process them using OCR, and return relevant pricing and product information to the user.
+The app will use the device's camera to capture images of product labels, process them using OCR, and return relevant pricing and product information to the user. This will give users the freedom to be able to preview useful information quickly about products before they buy it.
 
 ## 3. Key Components
 
@@ -14,11 +14,10 @@ The app will use the device's camera to capture images of product labels, proces
 
 - Developed for Android and iOS platforms
 - User interface for camera access and result display
-- Integration with OCR library
 
-### 3.2 OCR Engine
+### 3.2 OCR Library
 
-- EasyOCR or Claude for text recognition
+- EasyOCR or Claude AI for text recognition
 - Image preprocessing for optimal OCR results
 
 ## 4. Workflow
